@@ -29,3 +29,5 @@ backend/.env
 
 # Frontend build files
 frontend/dist/
+
+.code0/
