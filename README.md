@@ -186,3 +186,8 @@ Code0 helped me understand my project structure, identify UI issues, and improve
 
 ### Edit Application
 ![Edit Application](screenshots/edit-application.jpg)
+## Live Demo
+
+Try the deployed CareerTrack application here:
+
+**Live Website:** https://career-track-rouge.vercel.app/
