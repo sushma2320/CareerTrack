@@ -271,22 +271,28 @@ function App() {
               <option value="Contract">Contract</option>
             </select>
 
-            <label>Applied Date</label>
-            <input
-              type="date"
-              name="appliedDate"
-              value={formData.appliedDate}
-              onChange={handleChange}
-              required
-            />
+            <div className="date-field">
+              <label htmlFor="appliedDate">Applied Date</label>
+              <input
+                type="date"
+                id="appliedDate"
+                name="appliedDate"
+                value={formData.appliedDate}
+                onChange={handleChange}
+                required
+              />
+            </div>
 
-            <label>Application Deadline</label>
-            <input
-              type="date"
-              name="deadline"
-              value={formData.deadline}
-              onChange={handleChange}
-            />
+            <div className="date-field">
+              <label htmlFor="deadline">Application Deadline</label>
+              <input
+                type="date"
+                id="deadline"
+                name="deadline"
+                value={formData.deadline}
+                onChange={handleChange}
+              />
+            </div>
 
             <select
               name="status"

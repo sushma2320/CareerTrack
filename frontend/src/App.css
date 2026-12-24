@@ -195,11 +195,15 @@ textarea {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
 
-.application-form label {
+.application-form .date-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.application-form .date-field label {
   font-size: 13px;
   color: #52627a;
-  align-self: end;
-  margin-bottom: -10px;
 }
 
 .application-form textarea {
