@@ -53,7 +53,6 @@ CareerTrack/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── .env
 │   └── server.js
 │
 ├── frontend/
@@ -74,7 +73,7 @@ CareerTrack/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sushma2320/CareerTrack.git
 cd CareerTrack
 ```
 
