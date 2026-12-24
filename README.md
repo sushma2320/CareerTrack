@@ -158,3 +158,18 @@ Developed as a Software Developer Intern technical assessment project.
 **Project Name:** CareerTrack – Job Application Tracker
 
 **Category:** MERN Stack Web Application
+## AI Development Experience – Code0
+
+I used the Code0 VS Code extension during the development and improvement of CareerTrack.
+
+### Code0 Activities
+
+| Activity | What Code0 helped with | My verification |
+|---|---|---|
+| Project analysis | Reviewed the project structure, architecture, and code quality. | Reviewed the suggestions and identified areas for improvement. |
+| CSS cleanup | Removed leftover Vite template styles from the frontend. | Ran the frontend production build successfully. |
+| Date field alignment | Fixed the alignment of Applied Date and Application Deadline labels with their respective inputs. | Checked the changes and confirmed that the frontend production build succeeded. |
+
+### My Learning
+
+Code0 helped me understand my project structure, identify UI issues, and improve the code. I reviewed the proposed changes and verified the frontend build independently before considering the tasks complete.
