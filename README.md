@@ -173,3 +173,16 @@ I used the Code0 VS Code extension during the development and improvement of Car
 ### My Learning
 
 Code0 helped me understand my project structure, identify UI issues, and improve the code. I reviewed the proposed changes and verified the frontend build independently before considering the tasks complete.
+## Application Screenshots
+
+### Dashboard
+![CareerTrack Dashboard](screenshots/dashboard.jpg)
+
+### My Applications
+![My Applications](screenshots/applications.jpg)
+
+### Add Application
+![Add Application](screenshots/add-application.jpg)
+
+### Edit Application
+![Edit Application](screenshots/edit-application.jpg)
